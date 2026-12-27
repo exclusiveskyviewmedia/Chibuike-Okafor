@@ -1,7 +1,8 @@
 {
-  "name": "skyview-media-updated-website",
+  "name": "chibuike-okafor",
   "compatibility_date": "2026-12-26",
   "assets": {
-    "directory": "./public"
+    "directory": ".",
+    "not_found_handling": "404-page"
   }
 }
