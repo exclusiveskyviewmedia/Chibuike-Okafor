@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://chibuikeokafor.com/</loc></url>
-<url><loc>https://chibuikeokafor.com/about.html</loc></url>
-<url><loc>https://chibuikeokafor.com/portfolio.html</loc></url>
-<url><loc>https://chibuikeokafor.com/contact.html</loc></url>
-<url><loc>https://chibuikeokafor.com/bootcamp.html</loc></url>
+<url><loc>https://chibuikeokafor.com/about</loc></url>
+<url><loc>https://chibuikeokafor.com/portfolio</loc></url>
+<url><loc>https://chibuikeokafor.com/contact</loc></url>
+<url><loc>https://chibuikeokafor.com/bootcamp</loc></url>
+<url><loc>https://chibuikeokafor.com/leadership</loc></url>
+<url><loc>https://chibuikeokafor.com/ventures</loc></url>
 </urlset>

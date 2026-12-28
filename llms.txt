@@ -3,12 +3,18 @@
 
 ## Pages
 - [Home](https://chibuikeokafor.com/)
-- [About](https://chibuikeokafor.com/about.html)
+- [About](https://chibuikeokafor.com/about)
 - [SkyView Media](https://skyviewmedia.com.ng/)
-- [Portfolio](https://chibuikeokafor.com/portfolio.html)
-- [Contact](https://chibuikeokafor.com/contact.html)
-- [Agentic AI Bootcamp, 27 March 2027, Gwarinpa, Abuja](https://chibuikeokafor.com/bootcamp.html)
+- [Portfolio](https://chibuikeokafor.com/portfolio)
+- [Contact](https://chibuikeokafor.com/contact)
+- [Agentic AI Bootcamp, 27 March 2027, Gwarinpa, Abuja](https://chibuikeokafor.com/bootcamp)
 
 ## Contact
 - WhatsApp: +2348125795874
 - Email: chibuikegreat0024@gmail.com
+
+## Leadership and ventures
+- [Leadership](https://chibuikeokafor.com/leadership)
+- Founder: [SkyView Media](https://www.skyviewmedia.com.ng), [Skyward Homes](https://www.skywardhomes.com.ng)
+- Chief Marketing Officer: [VetandPay Technologies](https://www.vetandpay.ng)
+- [Blog](https://www.skyviewmedia.com.ng/blog/)
