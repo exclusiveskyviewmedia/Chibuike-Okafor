@@ -1,20 +1,31 @@
 # Chibuike Great Okafor
-> Digital marketing expert, trainer and founder of SkyView Media, based in Gwarinpa, Abuja, Nigeria. Former Financial Accounting Instructor with the Nigerian Air Force.
+
+> Chibuike Great Okafor is a Nigerian digital marketer, trainer and business leader based in Gwarinpa, Abuja. He founded SkyView Media and Skyward Homes and is the Chief Marketing Officer of VetandPay Technologies. He is a former Financial Accounting Instructor with the Nigerian Air Force, where he trained over 1,280 personnel.
+
+He focuses on digital marketing for political parties and candidates, and for real estate firms and developers, and also works with government agencies, corporations and businesses. He speaks and trains on digital marketing, sales, personal development and leadership. This file is an optional guide; https://chibuikeokafor.com/sitemap.xml lists every public page.
 
 ## Pages
-- [Home](https://chibuikeokafor.com/)
-- [About](https://chibuikeokafor.com/about)
-- [SkyView Media](https://skyviewmedia.com.ng/)
-- [Portfolio](https://chibuikeokafor.com/portfolio)
-- [Contact](https://chibuikeokafor.com/contact)
-- [Agentic AI Bootcamp, 27 March 2027, Gwarinpa, Abuja](https://chibuikeokafor.com/bootcamp)
+- [Home](https://chibuikeokafor.com/): Who he is, who he serves, the brands he leads and client testimonials
+- [About](https://chibuikeokafor.com/about): His roles and his path from the Nigerian Air Force to marketing
+- [Leadership](https://chibuikeokafor.com/leadership): His work in digital marketing, personal development and leadership, with common questions answered
+- [Portfolio](https://chibuikeokafor.com/portfolio): Client work, websites built, training, videos and conferences
+- [Ventures](https://chibuikeokafor.com/ventures): The companies he founded and serves
+- [Contact](https://chibuikeokafor.com/contact): WhatsApp and email for consultations, speaking, training and proposals
+- [Agentic AI Bootcamp](https://chibuikeokafor.com/bootcamp): One-day hands-on AI agents training on 27 March 2027 in Gwarinpa, Abuja
+
+## Companies
+- [SkyView Media](https://skyviewmedia.com.ng/): Digital marketing and business growth agency in Abuja. Founder and CEO
+- [Skyward Homes](https://www.skywardhomes.com.ng/): Real estate brand. Founder
+- [VetandPay Technologies](https://www.vetandpay.ng/): Nigerian fintech escrow platform. Chief Marketing Officer
+
+## Articles
+- [SkyView Media Blog](https://skyviewmedia.com.ng/blog/): Guides on digital marketing, websites, SEO and AI
+
+## Profiles
+- [LinkedIn](https://www.linkedin.com/in/chibuike-great-okafor)
+- [Facebook](https://www.facebook.com/chibuikegreatokafor0024)
+- [Instagram](https://www.instagram.com/chibuikeoka4/)
 
 ## Contact
-- WhatsApp: +2348125795874
-- Email: chibuikegreat0024@gmail.com
-
-## Leadership and ventures
-- [Leadership](https://chibuikeokafor.com/leadership)
-- Founder: [SkyView Media](https://www.skyviewmedia.com.ng), [Skyward Homes](https://www.skywardhomes.com.ng)
-- Chief Marketing Officer: [VetandPay Technologies](https://www.vetandpay.ng)
-- [Blog](https://www.skyviewmedia.com.ng/blog/)
+- WhatsApp: +234 812 579 5874
+- Email: see the [contact page](https://chibuikeokafor.com/contact)
